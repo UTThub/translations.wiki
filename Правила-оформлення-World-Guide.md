@@ -3,46 +3,75 @@
 # Absalom and Starstone Isle
 
 ### Nations
+
 **Absalom [N]**
+
 **Grand Council**
+
 **Capital:** Absalom (303,900)
 
 ### Peoples
+
 All
 
 ### Languages
+
 All
 
 ### Factions
+
 Firebrands
+
 Knights of Lastwall
+
 Pathfinder Society
 
 ### Religions
+
 Abadar
+
 Cayden Cailean
+
 Iomedae
+
 Irori
+
 Norgorber
+
 Shelyn
 
 ### Resources
+
 Alcohol/Drugs
+
 Armor/Weapons
+
 Books/Lore
+
 Jewelry/Gems
+
 Lumber
+
 Luxury Goods and Art
+
 Magic Items
+
 Ores
+
 Seafood
+
 Ships
+
 Skymetal
+
 Textiles
 
 ### Map
+
 Escadar
+
 Aeon Tower
+
 Rovagug’s Hall
 ...
 
