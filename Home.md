@@ -1,1 +1,1 @@
-Welcome to the translations wiki!
+Ласкаво просимо до вікі!
