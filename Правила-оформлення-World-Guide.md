@@ -56,6 +56,30 @@ Rovagug’s Hall
 ...
 #### Archaic Wayfinders
 
+ОСНОВНИЙ ТЕКСТ
+
+## BACKGROUNDS
+
+### CHILD OF THE PUDDLE (BACKGROUND)
+You grew up in the soggy, squalid quarter of Absalom known as the Puddles. You’re at home in tightly packed urban environments. Choose two ability boosts. One must be to Dexterity or Intelligence, and one is a free ability boost. You’re trained in the Acrobatics skill and the Absalom Lore skill. You gain the Steady Balance skill feat.
+
+...
+
+## Pathfinder Agent
+
+You’re a field agent of the globe-trotting Pathfinder Society, sworn to report, explore, and cooperate. You explore the world, gathering artifacts and antiquities, and record your adventures for posterity
+
+### PATHFINDER AGENT DEDICATION (FEAT 2)
+
+**UNCOMMON, ARCHETYPE, DEDICATION**
+
+**Prerequisites** member of the Pathfinder Society; **Access** You are from Absalom.
+
+Your Pathfinder training has broadened your horizons and made you more flexible at various skills, since you never know when you might need an obscure skill to complete your mission. You become trained in one skill of your choice, or expert in a skill of your choice in which you were trained. You also become trained in Pathfinder Lore, or an expert if you were already trained. When using a skill untrained, your proficiency bonus is equal to your level instead of 0. You gain access to wayfinders (Core Rulebook page 617).
+
+**Special** You cannot select another dedication feat until you have gained two other feats from the Pathfinder agent archetype.
+
+
 # SIDEBARS
 
 ## SIDEBAR 1
