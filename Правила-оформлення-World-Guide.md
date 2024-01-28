@@ -1,7 +1,6 @@
 Для приклада глава **Absalom and Starstone Isle** з **[PF2] Lost Omens #1 - World Guide**
 
-# Absalom and
-Starstone Isle
+# Absalom and Starstone Isle
 
 ### Nations
 **Absalom [N]**
