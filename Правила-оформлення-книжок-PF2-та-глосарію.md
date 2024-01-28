@@ -49,4 +49,4 @@ Age of Darkness
 
 # Правила під конкретні книги
 
-[PF2] Lost Omens #1 - World Guide
+[Правила оформлення World Guide]
